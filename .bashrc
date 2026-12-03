@@ -8,6 +8,7 @@
 # for micro journal
 export PATH="$HOME/.local/bin:$PATH"
 
+
 # ble.sh (autosuggestions and syntax highlighting)
 [ -f "$HOME/.local/share/blesh/ble.sh" ] && source "$HOME/.local/share/blesh/ble.sh"
 
