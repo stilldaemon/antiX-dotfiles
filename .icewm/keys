@@ -80,7 +80,7 @@ key "Super+e" desktop-defaults-run -fm
 key "Super+Shift+e" desktop-defaults-run -r -t
 key "Super+Enter" desktop-defaults-run -t
 #key "Super+n" desktop-defaults-run -t nvim
-key "Super+m" kitty --start-as=fullscreen sh -c 'micro "$HOME/notes/daily/$(date +%F).org"'
+key "Super+m" ~/.local/bin/journal
 #key "Super+Shift+u" x-terminal-emulator -e sudo /usr/local/bin/cli-aptiX --pause
 #key "Ctrl+Alt+u" gftp
 #key "Ctrl+Alt+i" desktop-defaults-run -i
