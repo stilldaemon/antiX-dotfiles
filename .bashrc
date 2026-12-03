@@ -5,6 +5,9 @@
 # If not running interactively, don't do anything
 [ -z "$PS1" ] && return
 
+# for micro journal
+export PATH="$HOME/.local/bin:$PATH"
+
 # ble.sh (autosuggestions and syntax highlighting)
 [ -f "$HOME/.local/share/blesh/ble.sh" ] && source "$HOME/.local/share/blesh/ble.sh"
 
@@ -136,7 +139,7 @@ esac
 export NO_AT_BRIDGE=1
 
 # startx as user for all antiX 'desktop' options alias
-alias srj="startx /usr/local/bin/desktop-session rox-jwm"
+alias srj="startx /usr/bin/desktop-session rox-jwm"
 alias srf="startx /usr/local/bin/desktop-session rox-fluxbox"
 alias sri="startx /usr/local/bin/desktop-session rox-icewm"
 alias szj="startx /usr/local/bin/desktop-session zzz-jwm"
