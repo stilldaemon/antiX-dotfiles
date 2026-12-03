@@ -1,0 +1,16 @@
+# =========================================
+# Dotfiles .gitignore for stilldaemon/dotfiles
+# =========================================
+
+# ── micro editor leftovers ──
+*.save
+*.save.*
+
+# ── icewm session junk ──
+.ICEauthority
+.Xauthority
+.xsession-errors
+
+# ── antiX experiment leftovers ──
+*.log
+core
