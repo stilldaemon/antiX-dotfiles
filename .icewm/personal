@@ -1,0 +1,5 @@
+
+separator
+prog "antiX Cloud" "/usr/share/icons/papirus-antix/48x48/places/folder-red-meocloud.png" antix-cloud
+prog "Neovim" "/usr/share/icons/papirus-antix/48x48/categories/nvim.png" desktop-defaults-run -t nvim 
+

@@ -1,0 +1,18 @@
+#prog "Terminal" /usr/share/icons/Qogir/scalable/apps/terminal.png desktop-defaults-run -t
+#prog "Web Browser" /usr/share/icons/Qogir/scalable/apps/web-browser.png desktop-defaults-run -b
+#menufile "Applications" /usr/share/icons/Qogir/scalable/apps/applications-all.png menu-applications
+include menu-applications
+}
+separator
+#	menu "Desktop" /usr/share/icons/Qogir/48/places/user-desktop.png {
+    menufile "Other Desktops" /usr/share/icons/Qogir/48/places/user-desktop.png /usr/share/desktop-session/wm-menus/icewm-wm-menu
+    separator
+    menuprog "Desktop Folder" /usr/share/icons/Qogir/48/places/desktop.png /usr/local/bin/icewm-menu-Desktop.sh
+    separator
+    prog "RoxPanel on/off" /usr/share/icons/Qogir/48/places/folder_color_default.png paneltoggle.sh
+    prog "Conky on/off" /usr/share/icons/Qogir/48/places/folder_color_default.png conkytoggle.sh
+}
+separator
+#    prog "App Killer" /usr/share/icons/Qogir/scalable/apps/offgame.png xkill
+    prog "Control Centre" /usr/share/icons/Qogir/scalable/apps/control-center2.png antixcc.sh
+}

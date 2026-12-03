@@ -1,0 +1,15 @@
+TaskBarAtTop=1
+TaskBarShowWorkspaces=0
+TaskBarShowCollapseButton=0
+NetStatusShowOnlyRunning=1
+TaskBarShowCPUStatus=1
+TaskBarShowMEMStatus=1
+ShowRun=0
+TimeFormat="%I:%M %p "
+TaskBarShowShowDesktopButton=1
+TaskBarClockLeds=1
+CenterLarge=1
+ShowMenuButtonIcon=0
+ShowMoveSizeStatus=0
+TaskBarWidthPercentage=100
+TaskBarJustify=left
